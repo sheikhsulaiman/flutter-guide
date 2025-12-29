@@ -52,7 +52,7 @@ Simply open the `index.html` file in any modern web browser:
 
 ```bash
 # Clone or download this repository
-git clone <repository-url>
+git clone https://github.com/sheikhsulaiman/flutter-guide
 
 # Open the guide
 open index.html  # macOS
@@ -61,6 +61,7 @@ xdg-open index.html  # Linux
 ```
 
 Or view it directly by double-clicking the `index.html` file.
+Or view [ONLINE](https://sheikhsulaiman.github.io/flutter-guide/)
 
 ## 📚 Guide Contents
 
